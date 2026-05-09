@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>واجهة التحقيق — DF-2026-009</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <div class="app-layout">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <div class="brand-icon">🔬</div>
+        <div>
+          <div class="brand-text">مختبر التحقيقات الرقمية</div>
+          <div class="brand-sub">DIGITAL FORENSICS LAB</div>
+        </div>
+      </div>
+
+      <div class="topbar-case">
+        <span class="case-badge">📁 DF-2026-009</span>
+        <div class="progress-container">
+          <span>التقدم:</span>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-fill" id="progressFill"></div>
+          </div>
+          <span id="progressLabel">0/13</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a href="report-template.html" class="btn-sm btn-ghost" target="_blank">📋 تعليمات التقرير</a>
+        <a href="rubric.html" class="btn-sm btn-ghost" target="_blank">📊 التقييم</a>
+        <a href="index.html" class="btn-sm btn-ghost">← الرئيسية</a>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="investigation-main">
+
+      <!-- ALERT -->
+      <div class="alert-box info" style="margin-bottom:2rem">
+        🎓 <strong>تعليمات:</strong> استخدم الأدوات أدناه لتحليل الأدلة الرقمية. لا تعتمد كل ما يظهر لك؛ صنّف العناصر داخل الأدوات إلى أدلة مهمة أو تشتيت، واكتب سبب قرارك في دفتر الأدلة.
+        <span style="color:var(--accent-orange);margin-right:1rem">⚠ لا تحكم على القضية — دورك تحليل الأدلة وعرضها بموضوعية.</span>
+      </div>
+      <div class="alert-box warning" style="margin-bottom:2rem">
+        <strong>تنبيه مهم للطلبة:</strong> هذا الموقع محاكاة تعليمية فقط. لا يستقبل الموقع ولا يرسل ولا يحفظ أي بيانات أو إجابات على خادم خارجي. أي بيانات أو قرارات تسجلها أثناء التحليل تبقى للاستخدام الشخصي فقط لمساعدتك على إعداد تقريرك النهائي باستخدام Microsoft Word، ثم تحويله إلى PDF وإرساله إلى المشرف عبر البوابة الأكاديمية. يبدأ العمل في التقرير بتاريخ 09/05/2026، وآخر موعد للتسليم هو 14/05/2026.
+      </div>
+
+      <!-- SECTION: CASE INFO -->
+      <div class="section-header">
+        <div class="section-title">🗂 إدارة القضية</div>
+        <div class="section-sub">// case management & evidence registry</div>
+      </div>
+
+      <div class="tools-grid" style="margin-bottom:2rem">
+        <a class="tool-card" data-tool="case-manager" href="tools/case-manager.html">
+          <span class="tool-icon">📂</span>
+          <div class="tool-name">Case Manager</div>
+          <div class="tool-desc">معلومات القضية والأطراف</div>
+        </a>
+        <a class="tool-card" data-tool="evidence-viewer" href="tools/evidence-viewer.html">
+          <span class="tool-icon">🗄️</span>
+          <div class="tool-name">Evidence Viewer</div>
+          <div class="tool-desc">قائمة الأدلة المتاحة</div>
+        </a>
+        <a class="tool-card" data-tool="hash-calculator" href="tools/hash-calculator.html">
+          <span class="tool-icon">🔐</span>
+          <div class="tool-name">Hash Calculator</div>
+          <div class="tool-desc">التحقق من سلامة الأدلة</div>
+        </a>
+        <a class="tool-card" data-tool="timeline" href="tools/timeline.html">
+          <span class="tool-icon">🕐</span>
+          <div class="tool-name">Timeline</div>
+          <div class="tool-desc">التسلسل الزمني للأحداث</div>
+        </a>
+      </div>
+
+      <!-- SECTION: FORENSIC TOOLS -->
+      <div class="section-header">
+        <div class="section-title">🔍 أدوات التحليل الجنائي</div>
+        <div class="section-sub">// forensic analysis tools</div>
+      </div>
+
+      <div class="tools-grid" style="margin-bottom:2rem">
+        <a class="tool-card" data-tool="disk-explorer" href="tools/disk-explorer.html">
+          <span class="tool-icon">💾</span>
+          <div class="tool-name">Disk Image Explorer</div>
+          <div class="tool-desc">فحص صورة القرص الصلب</div>
+        </a>
+        <a class="tool-card" data-tool="metadata-analyzer" href="tools/metadata-analyzer.html">
+          <span class="tool-icon">🔍</span>
+          <div class="tool-name">Metadata Analyzer</div>
+          <div class="tool-desc">تحليل البيانات الوصفية</div>
+        </a>
+        <a class="tool-card" data-tool="recovered-files" href="tools/recovered-files.html">
+          <span class="tool-icon">🗂️</span>
+          <div class="tool-name">Recovered Files Tool</div>
+          <div class="tool-desc">استرجاع الملفات المحذوفة</div>
+        </a>
+      </div>
+
+      <!-- SECTION: COMMUNICATION -->
+      <div class="section-header">
+        <div class="section-title">📡 تحليل الاتصالات</div>
+        <div class="section-sub">// communications analysis</div>
+      </div>
+
+      <div class="tools-grid" style="margin-bottom:2rem">
+        <a class="tool-card" data-tool="email-analyzer" href="tools/email-analyzer.html">
+          <span class="tool-icon">📧</span>
+          <div class="tool-name">Email Analyzer</div>
+          <div class="tool-desc">تحليل رسائل البريد</div>
+        </a>
+        <a class="tool-card" data-tool="browser-history" href="tools/browser-history.html">
+          <span class="tool-icon">🌐</span>
+          <div class="tool-name">Browser History Viewer</div>
+          <div class="tool-desc">سجل تصفح الإنترنت</div>
+        </a>
+        <a class="tool-card" data-tool="usb-log" href="tools/usb-log.html">
+          <span class="tool-icon">🔌</span>
+          <div class="tool-name">USB Log Viewer</div>
+          <div class="tool-desc">سجل الأجهزة الخارجية</div>
+        </a>
+        <a class="tool-card" data-tool="network-analyzer" href="tools/network-analyzer.html">
+          <span class="tool-icon">🔗</span>
+          <div class="tool-name">Network Analyzer</div>
+          <div class="tool-desc">سجلات الشبكة والاتصالات</div>
+        </a>
+        <a class="tool-card" data-tool="mobile-evidence" href="tools/mobile-evidence.html">
+          <span class="tool-icon">📱</span>
+          <div class="tool-name">Mobile Evidence Viewer</div>
+          <div class="tool-desc">أدلة الهاتف المحمول</div>
+        </a>
+      </div>
+
+      <!-- SECTION: REPORT -->
+      <div class="section-header">
+        <div class="section-title">📝 إعداد التقرير</div>
+        <div class="section-sub">// report preparation</div>
+      </div>
+
+      <div class="tools-grid">
+        <a class="tool-card" data-tool="evidence-notebook" href="tools/evidence-notebook.html">
+          <span class="tool-icon">🧾</span>
+          <div class="tool-name">Evidence Notebook</div>
+          <div class="tool-desc">دفتر قرارات الطالب وتصنيف الأدلة</div>
+        </a>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>
+
+
