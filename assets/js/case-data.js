@@ -3,9 +3,9 @@
     caseNumber: "DF-2026-009",
     caseType: "تسريب بيانات وملكية تجارية",
     filingDate: "10/05/2026",
-    reportStartDate: "09/05/2026",
-    deadline: "14/05/2026",
-    reportDueDate: "14/05/2026",
+    reportStartDate: "01/12/2026",
+    deadline: "15/12/2026",
+    reportDueDate: "15/12/2026",
     status: "قيد التحقيق",
     complainant: "شركة الصفا للحلول المالية",
     suspect: {
