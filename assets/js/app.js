@@ -71,6 +71,9 @@ function openCaseManager() {
         بعد أيام ظهر جزء من هذه البيانات لدى <strong style="color:var(--accent-red)">${d.caseInfo.competitor}</strong>.
         تم ضبط جهاز الحاسوب المحمول الخاص بالموظف، وذاكرة USB، وهاتف محمول.
       </p>
+      <div class="alert-box info" style="margin-top:1rem;margin-bottom:1rem">
+        📌 <strong>ملاحظة إجرائية حول التكليف الزمني:</strong> وقعت أحداث الشكوى وضبط الأحراز في الفترة (أواخر نيسان وأيار 2026). وقد أُحيلت أحراز القضية وملفاتها الفنية إليك كخبير أدلة رقمية مستقل بموجب تكليف رسمي بتاريخ <strong>${d.caseInfo.reportStartDate}</strong> لإجراء الفحص الفني وإعداد التقرير النهائي للتسليم في موعد أقصاه <strong>${d.caseInfo.reportDueDate}</strong>.
+      </div>
     </div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem">
       <div class="card" style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem">

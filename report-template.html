@@ -10,7 +10,12 @@
   <div class="grid-bg"></div>
 
   <div class="page-container">
-    <a href="investigation.html" class="back-btn">← العودة إلى التحقيق</a>
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.5rem; flex-wrap:wrap; gap:1rem;">
+      <a href="investigation.html" class="back-btn">← العودة إلى التحقيق</a>
+      <button onclick="window.print()" class="btn-sm btn-ghost" style="display:inline-flex; align-items:center; gap:6px;">
+        🖨️ طباعة التعليمات (PDF)
+      </button>
+    </div>
 
     <div class="badge-top" style="margin-bottom:1.5rem">
       <span class="badge-dot"></span>
@@ -19,6 +24,24 @@
 
     <h1 class="page-title">تعليمات إعداد التقرير النهائي</h1>
     <p class="page-subtitle">// digital forensics investigation report guidelines</p>
+
+    <!-- WORD TEMPLATE DOWNLOAD CARD -->
+    <div class="card" style="border: 2px solid var(--accent-cyan); background: rgba(0, 243, 255, 0.05); margin-bottom: 2rem;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.25rem;">
+        <div>
+          <div style="font-size:1.15rem; font-weight:700; color:var(--text-primary); margin-bottom:0.35rem;">
+            📥 تحميل قالب التقرير الجنائي المعتمد (Word)
+          </div>
+          <div style="font-size:0.85rem; color:var(--text-secondary); line-height:1.6;">
+            قالب رسمي منسق وجاهز بصيغة (.docx) يحتوي على ترويسة الجامعة، بيانات المقرر 1462، وهيكل الأقسام الـ 11 مع الجداول وسلسلة الحفظ لتسهيل كتابة التقرير.
+          </div>
+        </div>
+        <a href="assets/docs/Digital_Forensics_Report_Template_1462.docx" class="btn-start" style="padding:0.75rem 1.5rem; font-size:0.9rem; white-space:nowrap;" download>
+          تحميل القالب (.docx)
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        </a>
+      </div>
+    </div>
 
     <div class="alert-box warning" style="margin-bottom:1rem">
       <strong>تنبيه مهم:</strong> لا يتم إنشاء التقرير النهائي داخل هذا الموقع، ولا توجد صفحة مخصصة لكتابة التقرير أو تسليمه. يجب إعداد التقرير بشكل مستقل باستخدام Microsoft Word، ثم تحويله إلى PDF وتسليمه عبر البوابة الأكاديمية في موعد أقصاه 15/12/2026.

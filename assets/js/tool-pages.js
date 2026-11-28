@@ -194,6 +194,9 @@
           ${infoBlock("تاريخ التسليم", c.reportDueDate)}
         </div>
         <p class="tool-paragraph">تقدمت ${c.complainant} بشكوى ضد موظف سابق يدعى ${c.suspect.name}. تدعي الشركة نسخ ملفات عملاء وتقارير مالية قبل الاستقالة، ثم حذف بعض الملفات من الجهاز. مهمة الطالب هي تحليل الأدلة وربطها زمنياً دون إصدار حكم نهائي.</p>
+        <div class="alert-box info" style="margin-top:1rem;margin-bottom:1rem">
+          📌 <strong>ملاحظة إجرائية حول التكليف الزمني:</strong> وقعت أحداث الشكوى وضبط الأحراز في الفترة (أواخر نيسان وأيار 2026). وقد أُحيلت أحراز القضية وملفاتها الفنية إليك كخبير أدلة رقمية مستقل بموجب تكليف رسمي بتاريخ <strong>${c.reportStartDate}</strong> لإجراء الفحص الفني وإعداد التقرير النهائي للتسليم في موعد أقصاه <strong>${c.reportDueDate}</strong>.
+        </div>
         ${copyButton(`القضية ${c.caseNumber}: ${c.caseType}. المشتكية: ${c.complainant}. المشتبه به: ${c.suspect.name}. تاريخ الاستقالة: ${c.suspect.resignDate}.`)}
         ${evidenceActions("case-summary", "Case Manager", "ملخص القضية", `شكوى ${c.complainant} ضد ${c.suspect.name} في قضية ${c.caseType}`)}
       `;

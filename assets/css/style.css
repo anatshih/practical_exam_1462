@@ -1600,4 +1600,69 @@ a.tool-card {
   }
 }
 
+/* ============ PRINT STYLES ============ */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .grid-bg,
+  .scan-line,
+  .topbar,
+  .back-btn,
+  .btn-start,
+  .nav-links,
+  .tool-actions,
+  .decision-buttons,
+  [onclick*="print"] {
+    display: none !important;
+  }
+  .page-container,
+  .tool-page-main,
+  .app-layout {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .card,
+  .alert-box,
+  .tool-work-card,
+  .notebook-entry {
+    background: #ffffff !important;
+    border: 1px solid #d0d7de !important;
+    box-shadow: none !important;
+    color: #111111 !important;
+    page-break-inside: avoid;
+  }
+  .card-title,
+  .page-title {
+    color: #0b3c5d !important;
+  }
+  .badge-top {
+    color: #0b3c5d !important;
+    border-color: #0b3c5d !important;
+    background: #f0f4f8 !important;
+  }
+  .rubric-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+  .rubric-table th {
+    background: #eaf2f8 !important;
+    color: #0b3c5d !important;
+    border: 1px solid #ccc !important;
+  }
+  .rubric-table td {
+    border: 1px solid #ddd !important;
+    color: #222222 !important;
+  }
+  .score-badge {
+    background: #0b3c5d !important;
+    color: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
 
